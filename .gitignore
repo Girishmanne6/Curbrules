@@ -1,5 +1,6 @@
 # Secrets — never commit
 .env
+frontend/.env.local
 
 # Python
 __pycache__/
@@ -12,5 +13,6 @@ backend/media/
 
 # Node
 node_modules/
+package-lock.json
 frontend/dist/
 *.tsbuildinfo

@@ -11,6 +11,12 @@ deterministic, fully unit-tested rule engine.
 
 ![status legend](https://img.shields.io/badge/LEGAL-2ecc71?style=flat-square) ![status legend](https://img.shields.io/badge/ILLEGAL-e74c3c?style=flat-square) ![status legend](https://img.shields.io/badge/CAUTION-f5a623?style=flat-square) ![status legend](https://img.shields.io/badge/UNKNOWN-8e9aab?style=flat-square)
 
+## Screenshots
+
+| Map + time-travel scrubber | Street-cleaning verdict + rules | Find legal parking |
+|---|---|---|
+| ![Map overview](docs/screenshots/01-map-overview.png) | ![Legality verdict](docs/screenshots/02-legality-verdict.png) | ![Find parking](docs/screenshots/03-find-parking.png) |
+
 ---
 
 ## Quick start
@@ -45,7 +51,17 @@ npm install && npm run dev
 
 ```bash
 cd backend
-python -m pytest tests -v        # 60 tests, no network or database server needed
+python -m pytest tests -v        # 71 tests, no network or database server needed
+```
+
+### Regenerate README screenshots
+
+With backend and frontend running locally:
+
+```bash
+npm install playwright          # one-time, repo root
+npx playwright install chromium # one-time
+node scripts/capture-screenshots.mjs
 ```
 
 ---
