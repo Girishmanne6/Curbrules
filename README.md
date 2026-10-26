@@ -378,15 +378,3 @@ The MVP is deliberately small, but nothing in the design is demo-only:
 
 No payments, no citywide ingestion, no enforcement tracking, no ticket
 prediction, no chatbot — and the AI never answers "is parking legal".
-
-## Resume bullets (feel free to adapt)
-
-- Built a parking-legality engine (FastAPI, PostgreSQL/PostGIS, React +
-  MapLibre) that renders block-level curb rules on a map and returns
-  deterministic LEGAL/ILLEGAL/CAUTION verdicts with step-by-step explanations.
-- Designed a normalized parking-rule DSL and a pure-function rule engine
-  handling day/time windows, overnight wraps, holiday exceptions, priority
-  conflicts, and duration look-ahead — covered by 60 unit/integration tests.
-- Integrated an OpenAI vision pipeline behind a mockable extractor interface
-  that converts sign photos into schema-validated rules asynchronously (RQ),
-  keeping AI strictly out of the legality decision path.
